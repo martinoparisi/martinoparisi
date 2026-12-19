@@ -3,7 +3,7 @@
 
 - 👨‍💻 All of my projects are available at [https://mar7yyy.it](https://mar7yyy.it)
 
-- 📫 How to reach me **parisimartino07@gmail.com**
+- 📫 How to reach me **martinoparisi@mar7yyy.it**
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/martinoparisi/](https://www.linkedin.com/in/martinoparisi/)
 
