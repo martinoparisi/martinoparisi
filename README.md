@@ -1,21 +1,14 @@
 <h1 align="center">yoo 👋, I'm mar7yyy</h1>
 <h3 align="center">a Claude and TypeScript lover from Italy</h3>
 
-<table border="0">
-  <tr>
-    <td valign="middle">
-      <img src="https://mar7yyy.it/logo.png" alt="mar7yyy logo" width="160" />
-    </td>
-    <td>
-      <ul>
-        <li>👨‍💻 All of my projects are available at <a href="https://mar7yyy.it">https://mar7yyy.it</a></li>
-        <li>📫 How to reach me <strong>martinoparisi@mar7yyy.it</strong></li>
-        <li>📄 Know about my experiences <a href="https://www.linkedin.com/in/martinoparisi/">https://www.linkedin.com/in/martinoparisi/</a></li>
-        <li>⚡ Fun fact <strong>I loooove music, i can't write code without it</strong></li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<img align="left" src="https://mar7yyy.it/logo.png" alt="mar7yyy logo" width="160" />
+
+- 👨‍💻 All of my projects are available at [https://mar7yyy.it](https://mar7yyy.it)
+- 📫 How to reach me **martinoparisi@mar7yyy.it**
+- 📄 Know about my experiences [https://www.linkedin.com/in/martinoparisi/](https://www.linkedin.com/in/martinoparisi/)
+- ⚡ Fun fact **I loooove music, i can't write code without it**
+
+<br clear="left" />
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
