@@ -7,7 +7,7 @@
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/martinoparisi/](https://www.linkedin.com/in/martinoparisi/)
 
-- ⚡ Fun fact **I loooove music, i can't write code withoit it**
+- ⚡ Fun fact **I loooove music, i can't write code without it**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
