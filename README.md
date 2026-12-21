@@ -30,13 +30,40 @@
 
 ## 🚀 featured projects
 
-<p align="left">
-  <a href="https://www.rabar.it"><img src="https://mar7yyy.it/loghi/rabar.svg" alt="RaBar" title="RaBar" height="60" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.nutriquore.it"><img src="https://mar7yyy.it/loghi/nutriquore.svg" alt="NutriQuore" title="NutriQuore" height="60" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://mar7yyy.it/loghi/mart.png" alt="MART" title="MART" height="60" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://www.rabar.it"><img src="https://mar7yyy.it/loghi/rabar.svg" alt="RaBar" height="64" /></a>
+      <br /><br />
+      <sub>the bar map rated by the people who've actually been there: price, drinks, variety, vibe & opening hours as five separate scores</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/web-React-61DAFB?style=flat-square" alt="web" />
+      <img src="https://img.shields.io/badge/android-Kotlin-7F52FF?style=flat-square" alt="android" />
+      <img src="https://img.shields.io/badge/iOS-SwiftUI-F05138?style=flat-square" alt="ios" />
+      <br /><sub>🟡 pre-launch</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.nutriquore.it"><img src="https://mar7yyy.it/loghi/nutriquore.svg" alt="NutriQuore" height="64" /></a>
+      <br /><br />
+      <sub>your grocery list built from your own supermarket's shelves, prices & deals, plus recipes from what you buy</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/iOS-SwiftUI-F05138?style=flat-square" alt="ios" />
+      <img src="https://img.shields.io/badge/android-Compose-4285F4?style=flat-square" alt="android" />
+      <img src="https://img.shields.io/badge/backend-Supabase-3ECF8E?style=flat-square" alt="supabase" />
+      <br /><sub>🟡 pre-launch</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://mar7yyy.it/loghi/mart.png" alt="MART" height="64" />
+      <br /><br />
+      <sub>video & live streaming with rules creators can actually read: public thresholds, clear revenue splits, human moderation</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=flat-square" alt="react ts" />
+      <img src="https://img.shields.io/badge/payments-Stripe-635BFF?style=flat-square" alt="stripe" />
+      <img src="https://img.shields.io/badge/db-Postgres-4169E1?style=flat-square" alt="postgres" />
+      <br /><sub>🛠️ in development · soon on watchmart.it</sub>
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ tech stack
 
