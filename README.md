@@ -22,20 +22,50 @@
   <a href="https://mar7yyy.it"><img src="https://img.shields.io/badge/mar7yyy.it-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 </p>
 
-<!-- hidden until filled in: spotify (deploy novatorem on Vercel, swap YOUR-APP) + featured projects (swap PROJECT-1/2)
+<!-- hidden until filled in: spotify (deploy novatorem on Vercel, swap YOUR-APP)
 ## 🎧 now playing
 
 <a href="https://open.spotify.com">
   <img src="https://YOUR-APP.vercel.app/api/spotify" alt="spotify now playing" />
 </a>
+-->
 
 ## 🚀 featured projects
 
-<p align="left">
-  <a href="https://github.com/martinoparisi/PROJECT-1"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=martinoparisi&repo=PROJECT-1&theme=tokyonight&hide_border=true" alt="PROJECT-1" /></a>
-  <a href="https://github.com/martinoparisi/PROJECT-2"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=martinoparisi&repo=PROJECT-2&theme=tokyonight&hide_border=true" alt="PROJECT-2" /></a>
-</p>
--->
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://www.rabar.it"><img src="https://mar7yyy.it/loghi/rabar.svg" alt="RaBar" height="64" /></a>
+      <h3><a href="https://www.rabar.it">RaBar</a></h3>
+      <sub>the bar map rated by the people who've actually been there: price, drinks, variety, vibe & opening hours as five separate scores</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/web-React-61DAFB?style=flat-square" alt="web" />
+      <img src="https://img.shields.io/badge/android-Kotlin-7F52FF?style=flat-square" alt="android" />
+      <img src="https://img.shields.io/badge/iOS-SwiftUI-F05138?style=flat-square" alt="ios" />
+      <br /><sub>🟡 pre-launch</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.nutriquore.it"><img src="https://mar7yyy.it/loghi/nutriquore.svg" alt="NutriQuore" height="64" /></a>
+      <h3><a href="https://www.nutriquore.it">NutriQuore</a></h3>
+      <sub>your grocery list built from your own supermarket's shelves, prices & deals, plus recipes from what you buy</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/iOS-SwiftUI-F05138?style=flat-square" alt="ios" />
+      <img src="https://img.shields.io/badge/android-Compose-4285F4?style=flat-square" alt="android" />
+      <img src="https://img.shields.io/badge/backend-Supabase-3ECF8E?style=flat-square" alt="supabase" />
+      <br /><sub>🟡 pre-launch</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://mar7yyy.it/loghi/mart.png" alt="MART" height="64" />
+      <h3>MART</h3>
+      <sub>video & live streaming with rules creators can actually read: public thresholds, clear revenue splits, human moderation</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=flat-square" alt="react ts" />
+      <img src="https://img.shields.io/badge/payments-Stripe-635BFF?style=flat-square" alt="stripe" />
+      <img src="https://img.shields.io/badge/db-Postgres-4169E1?style=flat-square" alt="postgres" />
+      <br /><sub>🛠️ in development · soon on watchmart.it</sub>
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ tech stack
 
