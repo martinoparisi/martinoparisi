@@ -22,20 +22,20 @@
   <a href="https://mar7yyy.it"><img src="https://img.shields.io/badge/mar7yyy.it-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 </p>
 
+<!-- hidden until filled in: spotify (deploy novatorem on Vercel, swap YOUR-APP) + featured projects (swap PROJECT-1/2)
 ## 🎧 now playing
 
-<!-- TODO: deploy https://github.com/novatorem/novatorem on Vercel with your Spotify keys, then swap YOUR-APP below -->
 <a href="https://open.spotify.com">
   <img src="https://YOUR-APP.vercel.app/api/spotify" alt="spotify now playing" />
 </a>
 
 ## 🚀 featured projects
 
-<!-- TODO: swap these placeholders with real projects -->
 <p align="left">
   <a href="https://github.com/martinoparisi/PROJECT-1"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=martinoparisi&repo=PROJECT-1&theme=tokyonight&hide_border=true" alt="PROJECT-1" /></a>
   <a href="https://github.com/martinoparisi/PROJECT-2"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=martinoparisi&repo=PROJECT-2&theme=tokyonight&hide_border=true" alt="PROJECT-2" /></a>
 </p>
+-->
 
 ## 🛠️ tech stack
 
