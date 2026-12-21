@@ -22,13 +22,11 @@
   <a href="https://mar7yyy.it"><img src="https://img.shields.io/badge/mar7yyy.it-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 </p>
 
-<!-- hidden until filled in: spotify (deploy novatorem on Vercel, swap YOUR-APP)
 ## 🎧 now playing
 
-<a href="https://open.spotify.com">
-  <img src="https://YOUR-APP.vercel.app/api/spotify" alt="spotify now playing" />
+<a href="https://spotify-now-playing-ten-bice.vercel.app/redirect">
+  <img src="https://spotify-now-playing-ten-bice.vercel.app/api/spotify" alt="spotify now playing" />
 </a>
--->
 
 ## 🚀 featured projects
 
