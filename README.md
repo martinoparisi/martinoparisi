@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="mailto:martinoparisi@mar7yyy.it?subject=NutriQuore%20acquisition">
+    <img src="./assets/nutriquore-for-sale.svg" alt="NutriQuore is for sale - email martinoparisi@mar7yyy.it" width="100%" />
+  </a>
+</p>
+
 <h1 align="center">yoo 👋, I'm mar7yyy</h1>
 
 <p align="center">
@@ -50,7 +56,7 @@
       <img src="https://img.shields.io/badge/iOS-SwiftUI-F05138?style=flat-square" alt="ios" />
       <img src="https://img.shields.io/badge/android-Compose-4285F4?style=flat-square" alt="android" />
       <img src="https://img.shields.io/badge/backend-Supabase-3ECF8E?style=flat-square" alt="supabase" />
-      <br /><sub>🟡 pre-launch</sub>
+      <br /><sub>💰 for sale · <a href="mailto:martinoparisi@mar7yyy.it?subject=NutriQuore%20acquisition">get in touch</a></sub>
     </td>
     <td align="center" width="33%">
       <img src="https://mar7yyy.it/loghi/mart.png" alt="MART" height="64" />

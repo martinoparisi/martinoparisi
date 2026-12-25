@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="NutriQuore is for sale - contact martinoparisi@mar7yyy.it">
+  <defs>
+    <style>
+      .m { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+      .cur { animation: b 1s steps(2) infinite; }
+      @keyframes b { 50% { opacity: 0 } }
+      .l2 { opacity: 0; animation: show .1s 0.8s forwards; }
+      .l3 { opacity: 0; animation: show .1s 1.4s forwards; }
+      @keyframes show { to { opacity: 1 } }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="996" height="196" rx="14" fill="#1A1B26" stroke="#A78BFA" stroke-width="3"/>
+  <circle cx="30" cy="26" r="7" fill="#F7768E"/><circle cx="54" cy="26" r="7" fill="#E0AF68"/><circle cx="78" cy="26" r="7" fill="#9ECE6A"/>
+  <text class="m" x="500" y="31" text-anchor="middle" font-size="15" fill="#565F89">mar7yyy@mar7yyy.it: ~</text>
+  <text class="m" x="36" y="82" font-size="24" fill="#C0CAF5"><tspan fill="#9ECE6A">$</tspan> nutriquore --status</text>
+  <text class="m l2" x="36" y="122" font-size="30" font-weight="700" fill="#FACC15">⚠ FOR SALE <tspan fill="#C0CAF5" font-weight="400" font-size="22">— iOS + Android + Supabase</tspan></text>
+  <text class="m l3" x="36" y="166" font-size="24" fill="#C0CAF5"><tspan fill="#9ECE6A">$</tspan> mail <tspan fill="#7DCFFF">martinoparisi@mar7yyy.it</tspan><tspan class="cur" fill="#A78BFA"> █</tspan></text>
+</svg>
