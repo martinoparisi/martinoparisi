@@ -1,14 +1,14 @@
+<p align="center">
+  <a href="mailto:martinoparisi@mar7yyy.it?subject=NutriQuore%20acquisition">
+    <img src="./assets/nutriquore-for-sale.svg" alt="NutriQuore is for sale - email martinoparisi@mar7yyy.it" width="100%" />
+  </a>
+</p>
+
 <h1 align="center">yoo 👋, I'm mar7yyy</h1>
 
 <p align="center">
   <a href="https://mar7yyy.it">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Claude+%26+TypeScript+lover;full-stack+dev+from+Italy+%F0%9F%87%AE%F0%9F%87%B9;can't+code+without+music+%F0%9F%8E%A7;shipping+stuff+on+mar7yyy.it" alt="typing intro" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="mailto:martinoparisi@mar7yyy.it?subject=NutriQuore%20acquisition">
-    <img src="https://img.shields.io/badge/%F0%9F%92%B0_NutriQuore_is_for_sale-interested%3F_email_martinoparisi%40mar7yyy.it-3ECF8E?style=for-the-badge" alt="NutriQuore is for sale - email martinoparisi@mar7yyy.it" />
   </a>
 </p>
 
