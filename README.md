@@ -12,9 +12,6 @@
   </a>
 </p>
 
-> [!IMPORTANT]
-> **💰 NutriQuore is for sale!** If you're interested in acquiring it, reach out at **[martinoparisi@mar7yyy.it](mailto:martinoparisi@mar7yyy.it?subject=NutriQuore%20acquisition)**.
-
 <img align="left" src="https://mar7yyy.it/logo.png" alt="mar7yyy logo" width="160" />
 
 - 👨‍💻 all my projects live at [mar7yyy.it](https://mar7yyy.it)
