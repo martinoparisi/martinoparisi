@@ -6,6 +6,15 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="mailto:martinoparisi@mar7yyy.it?subject=NutriQuore%20acquisition">
+    <img src="https://img.shields.io/badge/%F0%9F%92%B0_NutriQuore_is_for_sale-interested%3F_email_martinoparisi%40mar7yyy.it-3ECF8E?style=for-the-badge" alt="NutriQuore is for sale - email martinoparisi@mar7yyy.it" />
+  </a>
+</p>
+
+> [!IMPORTANT]
+> **💰 NutriQuore is for sale!** If you're interested in acquiring it, reach out at **[martinoparisi@mar7yyy.it](mailto:martinoparisi@mar7yyy.it?subject=NutriQuore%20acquisition)**.
+
 <img align="left" src="https://mar7yyy.it/logo.png" alt="mar7yyy logo" width="160" />
 
 - 👨‍💻 all my projects live at [mar7yyy.it](https://mar7yyy.it)
@@ -50,7 +59,7 @@
       <img src="https://img.shields.io/badge/iOS-SwiftUI-F05138?style=flat-square" alt="ios" />
       <img src="https://img.shields.io/badge/android-Compose-4285F4?style=flat-square" alt="android" />
       <img src="https://img.shields.io/badge/backend-Supabase-3ECF8E?style=flat-square" alt="supabase" />
-      <br /><sub>🟡 pre-launch</sub>
+      <br /><sub>💰 for sale · <a href="mailto:martinoparisi@mar7yyy.it?subject=NutriQuore%20acquisition">get in touch</a></sub>
     </td>
     <td align="center" width="33%">
       <img src="https://mar7yyy.it/loghi/mart.png" alt="MART" height="64" />
