@@ -1,29 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="NutriQuore is for sale - contact martinoparisi@mar7yyy.it">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0F2E22"/>
-      <stop offset="55%" stop-color="#14532D"/>
-      <stop offset="100%" stop-color="#3B1F6B"/>
-    </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#3ECF8E"/>
-      <stop offset="100%" stop-color="#A78BFA"/>
-    </linearGradient>
     <style>
-      .t { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
-      .pulse { animation: pulse 1.6s ease-in-out infinite; transform-origin: 140px 64px; }
-      @keyframes pulse { 0%,100% { transform: scale(1); opacity: 1 } 50% { transform: scale(1.08); opacity: .85 } }
-      .glow { animation: glow 2.4s ease-in-out infinite; }
-      @keyframes glow { 0%,100% { stroke-opacity: .55 } 50% { stroke-opacity: 1 } }
+      .m { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+      .cur { animation: b 1s steps(2) infinite; }
+      @keyframes b { 50% { opacity: 0 } }
+      .l2 { opacity: 0; animation: show .1s 0.8s forwards; }
+      .l3 { opacity: 0; animation: show .1s 1.4s forwards; }
+      @keyframes show { to { opacity: 1 } }
     </style>
   </defs>
-  <rect x="4" y="4" width="992" height="192" rx="22" fill="url(#bg)"/>
-  <rect class="glow" x="4" y="4" width="992" height="192" rx="22" fill="none" stroke="url(#edge)" stroke-width="4"/>
-  <g class="pulse">
-    <rect x="60" y="44" width="160" height="40" rx="20" fill="#FACC15"/>
-    <text class="t" x="140" y="71" text-anchor="middle" font-size="19" font-weight="800" fill="#1A1A1A" letter-spacing="2">FOR SALE</text>
-  </g>
-  <text class="t" x="240" y="78" font-size="44" font-weight="800" fill="#FFFFFF">NutriQuore is for sale</text>
-  <text class="t" x="60" y="128" font-size="22" fill="#D1FAE5">grocery lists from your own supermarket: iOS + Android apps, Supabase backend</text>
-  <text class="t" x="60" y="166" font-size="24" font-weight="700" fill="#FFFFFF">Interested? Email <tspan fill="#3ECF8E">martinoparisi@mar7yyy.it</tspan></text>
+  <rect x="2" y="2" width="996" height="196" rx="14" fill="#1A1B26" stroke="#A78BFA" stroke-width="3"/>
+  <circle cx="30" cy="26" r="7" fill="#F7768E"/><circle cx="54" cy="26" r="7" fill="#E0AF68"/><circle cx="78" cy="26" r="7" fill="#9ECE6A"/>
+  <text class="m" x="500" y="31" text-anchor="middle" font-size="15" fill="#565F89">mar7yyy@mar7yyy.it: ~</text>
+  <text class="m" x="36" y="82" font-size="24" fill="#C0CAF5"><tspan fill="#9ECE6A">$</tspan> nutriquore --status</text>
+  <text class="m l2" x="36" y="122" font-size="30" font-weight="700" fill="#FACC15">⚠ FOR SALE <tspan fill="#C0CAF5" font-weight="400" font-size="22">— iOS + Android + Supabase</tspan></text>
+  <text class="m l3" x="36" y="166" font-size="24" fill="#C0CAF5"><tspan fill="#9ECE6A">$</tspan> mail <tspan fill="#7DCFFF">martinoparisi@mar7yyy.it</tspan><tspan class="cur" fill="#A78BFA"> █</tspan></text>
 </svg>
